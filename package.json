@@ -1,0 +1,80 @@
+{
+  "name": "@blcklab/solis",
+  "version": "0.2.0",
+  "description": "Universal time-aware lighting system with light, dark, system, and solar-aware auto modes.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Avelurs Tinio",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/blcklab/solis.git"
+  },
+  "homepage": "https://github.com/blcklab/solis#readme",
+  "bugs": {
+    "url": "https://github.com/blcklab/solis/issues"
+  },
+  "sideEffects": false,
+  "files": [
+    "dist"
+  ],
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./core": {
+      "types": "./dist/core/index.d.ts",
+      "import": "./dist/core/index.js"
+    },
+    "./browser": {
+      "types": "./dist/browser/index.d.ts",
+      "import": "./dist/browser/index.js"
+    },
+    "./solar": {
+      "types": "./dist/solar/index.d.ts",
+      "import": "./dist/solar/index.js"
+    },
+    "./icons": {
+      "types": "./dist/icons/index.d.ts",
+      "import": "./dist/icons/index.js"
+    },
+    "./icons/auto.svg": "./dist/icons/auto.svg"
+  },
+  "scripts": {
+    "clean": "node scripts/clean.mjs",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "build": "node scripts/build.mjs",
+    "test": "npm run build && node --test test/*.test.mjs",
+    "typecheck:node": "tsc -p test/node-only-types/tsconfig.json --noEmit",
+    "pack:dry": "npm pack --dry-run",
+    "check": "npm run typecheck && npm test && npm run typecheck:node && npm run pack:dry",
+    "demo": "node scripts/demo-server.mjs",
+    "test:e2e": "npm run build && playwright test"
+  },
+  "dependencies": {
+    "@blcklab/helios": "1.1.6"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.63.0",
+    "typescript": "^5.8.3"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "theme",
+    "dark-mode",
+    "light-mode",
+    "solar",
+    "sunrise",
+    "sunset",
+    "typescript",
+    "css"
+  ],
+  "publishConfig": {
+    "access": "public"
+  }
+}
