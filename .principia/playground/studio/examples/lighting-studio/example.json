@@ -1,0 +1,8 @@
+{
+  "description": "A day-to-night landscape driven by real Solis lighting state.",
+  "autoRun": true,
+  "viewport": {
+    "preset": "responsive",
+    "height": 900
+  }
+}

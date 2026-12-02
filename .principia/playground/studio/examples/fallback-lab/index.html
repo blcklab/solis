@@ -1,0 +1,127 @@
+<main class="solis-shell">
+  <header>
+    <span class="solis-kicker">
+      BLCKLAB / SOLIS / 0.2.0
+    </span>
+    <h1>
+      Fallback Observatory
+    </h1>
+    <p>
+      Inspect polar day, polar night and unavailable solar data.
+    </p>
+  </header>
+  <div class="solis-grid">
+    <section class="solis-panel">
+      <h2>
+        Solar conditions
+      </h2>
+      <label for="solis-condition">
+        Provider response
+      </label>
+      <select id="solis-condition">
+        <option value="normal">
+          Normal
+        </option>
+        <option value="polar-day">
+          Polar day
+        </option>
+        <option selected="" value="polar-night">
+          Polar night
+        </option>
+        <option value="unavailable">
+          Unavailable
+        </option>
+      </select>
+      <label for="solis-fallback">
+        Fallback theme
+      </label>
+      <select id="solis-fallback">
+        <option value="system">
+          System
+        </option>
+        <option selected="" value="light">
+          Light
+        </option>
+        <option value="dark">
+          Dark
+        </option>
+      </select>
+      <label for="solis-system">
+        System theme
+      </label>
+      <select id="solis-system">
+        <option value="light">
+          Light
+        </option>
+        <option selected="" value="dark">
+          Dark
+        </option>
+      </select>
+      <label>
+        <input checked="" id="solis-location" type="checkbox"/>
+        Supply a valid location
+      </label>
+    </section>
+    <section class="solis-panel">
+      <h2>
+        Resolver result
+      </h2>
+      <div class="solis-sample" id="solis-sample">
+        <h2 id="solis-condition-value">
+          —
+        </h2>
+        <p id="solis-explanation">
+          —
+        </p>
+        <div class="solis-glow">
+        </div>
+      </div>
+      <p>
+        These are explicit provider scenarios, not geographic observations.
+      </p>
+    </section>
+  </div>
+  <section aria-label="Lighting state" class="solis-metrics">
+    <div class="solis-metric">
+      <span>
+        Requested mode
+      </span>
+      <strong id="solis-mode-value">
+        —
+      </strong>
+    </div>
+    <div class="solis-metric">
+      <span>
+        Resolved theme
+      </span>
+      <strong id="solis-theme-value">
+        —
+      </strong>
+    </div>
+    <div class="solis-metric">
+      <span>
+        Solar phase
+      </span>
+      <strong id="solis-phase-value">
+        —
+      </strong>
+    </div>
+    <div class="solis-metric">
+      <span>
+        Intensity
+      </span>
+      <strong id="solis-intensity-value">
+        —
+      </strong>
+    </div>
+  </section>
+  <details>
+    <summary>
+      Inspect actual Solis state
+    </summary>
+    <pre class="solis-output" id="solis-state"></pre>
+  </details>
+  <footer class="solis-foot">
+    Solis 0.2.0 · Headless lighting · Host-owned presentation
+  </footer>
+</main>

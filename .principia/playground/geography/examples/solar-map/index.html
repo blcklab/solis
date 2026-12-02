@@ -1,0 +1,124 @@
+<main class="solis-shell">
+  <header>
+    <span class="solis-kicker">
+      BLCKLAB / SOLIS / 0.2.0
+    </span>
+    <h1>
+      Geographic Solar Lab
+    </h1>
+    <p>
+      Use the actual Helios package through an explicit Solis SolarProvider.
+    </p>
+  </header>
+  <div class="solis-grid">
+    <section class="solis-panel">
+      <h2>
+        Location and instant
+      </h2>
+      <label for="solis-city">
+        Preset
+      </label>
+      <select id="solis-city">
+        <option selected="" value="manila">
+          Manila
+        </option>
+        <option value="tokyo">
+          Tokyo
+        </option>
+        <option value="london">
+          London
+        </option>
+        <option value="tromso">
+          Tromsø
+        </option>
+        <option value="newyork">
+          New York
+        </option>
+      </select>
+      <label for="solis-date">
+        Browser-local date
+      </label>
+      <input id="solis-date" type="date" value="2026-06-21"/>
+      <label for="solis-time">
+        Browser-local time
+        <strong id="solis-time-label">
+        </strong>
+      </label>
+      <input id="solis-time" max="1439" min="0" step="1" type="range" value="720"/>
+      <div class="solis-actions">
+        <button id="solis-now" type="button">
+          Use current instant
+        </button>
+      </div>
+      <p>
+        Coordinates are fixed public city presets. No geolocation request is made.
+      </p>
+    </section>
+    <section class="solis-panel">
+      <h2>
+        Helios solar events
+      </h2>
+      <div class="solis-sample" id="solis-sample">
+        <h2 id="solis-city-value">
+          —
+        </h2>
+        <p id="solis-rise">
+          —
+        </p>
+        <p id="solis-set">
+          —
+        </p>
+        <p id="solis-zone">
+          —
+        </p>
+        <div class="solis-glow">
+        </div>
+      </div>
+      <p aria-live="polite" class="solis-status" id="solis-status">
+      </p>
+    </section>
+  </div>
+  <section aria-label="Lighting state" class="solis-metrics">
+    <div class="solis-metric">
+      <span>
+        Requested mode
+      </span>
+      <strong id="solis-mode-value">
+        —
+      </strong>
+    </div>
+    <div class="solis-metric">
+      <span>
+        Resolved theme
+      </span>
+      <strong id="solis-theme-value">
+        —
+      </strong>
+    </div>
+    <div class="solis-metric">
+      <span>
+        Solar phase
+      </span>
+      <strong id="solis-phase-value">
+        —
+      </strong>
+    </div>
+    <div class="solis-metric">
+      <span>
+        Intensity
+      </span>
+      <strong id="solis-intensity-value">
+        —
+      </strong>
+    </div>
+  </section>
+  <details>
+    <summary>
+      Inspect actual Solis state
+    </summary>
+    <pre class="solis-output" id="solis-state"></pre>
+  </details>
+  <footer class="solis-foot">
+    Solis 0.2.0 · Headless lighting · Host-owned presentation
+  </footer>
+</main>

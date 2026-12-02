@@ -1,0 +1,8 @@
+{
+  "description": "Use the actual Helios package through an explicit Solis SolarProvider.",
+  "autoRun": true,
+  "viewport": {
+    "preset": "responsive",
+    "height": 790
+  }
+}

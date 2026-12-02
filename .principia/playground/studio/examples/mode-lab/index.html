@@ -1,0 +1,127 @@
+<main class="solis-shell">
+  <header>
+    <span class="solis-kicker">
+      BLCKLAB / SOLIS / 0.2.0
+    </span>
+    <h1>
+      Mode Laboratory
+    </h1>
+    <p>
+      Explore mode sequences, system preference and host-owned theme application.
+    </p>
+  </header>
+  <div class="solis-grid">
+    <section class="solis-panel">
+      <h2>
+        Mode sequence
+      </h2>
+      <label for="solis-mode">
+        Requested mode
+      </label>
+      <select id="solis-mode">
+        <option value="auto">
+          Auto
+        </option>
+        <option selected="" value="system">
+          System
+        </option>
+        <option value="light">
+          Light
+        </option>
+        <option value="dark">
+          Dark
+        </option>
+      </select>
+      <label for="solis-order">
+        Cycle order
+      </label>
+      <select id="solis-order">
+        <option selected="" value="default">
+          System → Light → Dark → Auto
+        </option>
+        <option value="compact">
+          Light → Dark → Auto
+        </option>
+      </select>
+      <label for="solis-system">
+        Simulated OS theme
+      </label>
+      <select id="solis-system">
+        <option value="light">
+          Light
+        </option>
+        <option selected="" value="dark">
+          Dark
+        </option>
+      </select>
+      <div class="solis-actions">
+        <button id="solis-previous" type="button">
+          Previous
+        </button>
+        <button id="solis-next" type="button">
+          Next
+        </button>
+      </div>
+    </section>
+    <section class="solis-panel">
+      <h2>
+        Application preview
+      </h2>
+      <div class="solis-sample" id="solis-sample">
+        <h2>
+          Quiet by design
+        </h2>
+        <p>
+          Host UI follows the resolved theme.
+        </p>
+        <div class="solis-glow">
+        </div>
+      </div>
+      <p class="solis-status" id="solis-order-value">
+      </p>
+    </section>
+  </div>
+  <section aria-label="Lighting state" class="solis-metrics">
+    <div class="solis-metric">
+      <span>
+        Requested mode
+      </span>
+      <strong id="solis-mode-value">
+        —
+      </strong>
+    </div>
+    <div class="solis-metric">
+      <span>
+        Resolved theme
+      </span>
+      <strong id="solis-theme-value">
+        —
+      </strong>
+    </div>
+    <div class="solis-metric">
+      <span>
+        Solar phase
+      </span>
+      <strong id="solis-phase-value">
+        —
+      </strong>
+    </div>
+    <div class="solis-metric">
+      <span>
+        Intensity
+      </span>
+      <strong id="solis-intensity-value">
+        —
+      </strong>
+    </div>
+  </section>
+  <details>
+    <summary>
+      Inspect actual Solis state
+    </summary>
+    <pre class="solis-output" id="solis-state"></pre>
+  </details>
+  <footer class="solis-foot">
+    Solis 0.2.0 · Headless lighting · Host-owned presentation
+  </footer>
+</main>

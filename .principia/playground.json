@@ -1,0 +1,102 @@
+{
+  "title": "Solis Playground",
+  "description": "Time-aware lighting and solar experiments.",
+  "defaultPlugin": "studio",
+  "plugins": [
+    {
+      "id": "studio",
+      "label": "Lighting Studio",
+      "adapter": "dom",
+      "asset": {
+        "provider": "jsdelivr-npm",
+        "package": "@blcklab/solis",
+        "version": "0.2.0",
+        "path": "dist/core/index.js"
+      },
+      "examplesRoot": ".principia/playground/studio/examples",
+      "defaultExample": "lighting-studio",
+      "examples": [
+        {
+          "id": "lighting-studio",
+          "label": "Lighting Studio",
+          "description": "A day-to-night landscape driven by real Solis lighting state.",
+          "viewport": {
+            "preset": "responsive",
+            "height": 900
+          }
+        },
+        {
+          "id": "phase-atlas",
+          "label": "Phase Atlas",
+          "description": "Inspect how Solis classifies dawn, day, dusk and night.",
+          "viewport": {
+            "preset": "responsive",
+            "height": 740
+          }
+        },
+        {
+          "id": "intensity-lab",
+          "label": "Intensity Laboratory",
+          "description": "Compare automatic intensity and a manual override using the pure resolver.",
+          "viewport": {
+            "preset": "responsive",
+            "height": 740
+          }
+        },
+        {
+          "id": "mode-lab",
+          "label": "Mode Laboratory",
+          "description": "Explore mode sequences, system preference and host-owned theme application.",
+          "viewport": {
+            "preset": "responsive",
+            "height": 740
+          }
+        },
+        {
+          "id": "fallback-lab",
+          "label": "Fallback Observatory",
+          "description": "Inspect polar day, polar night and unavailable solar data.",
+          "viewport": {
+            "preset": "responsive",
+            "height": 740
+          }
+        }
+      ]
+    },
+    {
+      "id": "geography",
+      "label": "Geographic Solar",
+      "adapter": "dom",
+      "asset": {
+        "provider": "jsdelivr-npm",
+        "package": "@blcklab/solis",
+        "version": "0.2.0",
+        "path": "dist/core/index.js"
+      },
+      "examplesRoot": ".principia/playground/geography/examples",
+      "defaultExample": "solar-map",
+      "examples": [
+        {
+          "id": "solar-map",
+          "label": "Geographic Solar Lab",
+          "description": "Use the actual Helios package through an explicit Solis SolarProvider.",
+          "viewport": {
+            "preset": "responsive",
+            "height": 790
+          }
+        }
+      ],
+      "imports": [
+        {
+          "id": "helios",
+          "asset": {
+            "provider": "jsdelivr-npm",
+            "package": "@blcklab/helios",
+            "version": "1.1.6",
+            "path": "dist/index.js"
+          }
+        }
+      ]
+    }
+  ]
+}

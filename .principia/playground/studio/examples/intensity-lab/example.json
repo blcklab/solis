@@ -1,0 +1,8 @@
+{
+  "description": "Compare automatic intensity and a manual override using the pure resolver.",
+  "autoRun": true,
+  "viewport": {
+    "preset": "responsive",
+    "height": 740
+  }
+}

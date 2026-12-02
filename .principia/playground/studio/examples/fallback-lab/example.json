@@ -1,0 +1,8 @@
+{
+  "description": "Inspect polar day, polar night and unavailable solar data.",
+  "autoRun": true,
+  "viewport": {
+    "preset": "responsive",
+    "height": 740
+  }
+}

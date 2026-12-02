@@ -1,0 +1,8 @@
+{
+  "description": "Inspect how Solis classifies dawn, day, dusk and night.",
+  "autoRun": true,
+  "viewport": {
+    "preset": "responsive",
+    "height": 740
+  }
+}

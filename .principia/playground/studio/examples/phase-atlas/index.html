@@ -1,0 +1,121 @@
+<main class="solis-shell">
+  <header>
+    <span class="solis-kicker">
+      BLCKLAB / SOLIS / 0.2.0
+    </span>
+    <h1>
+      Phase Atlas
+    </h1>
+    <p>
+      Inspect how Solis classifies dawn, day, dusk and night.
+    </p>
+  </header>
+  <div class="solis-grid">
+    <section class="solis-panel">
+      <h2>
+        Phase samples
+      </h2>
+      <div class="solis-phase-grid">
+        <button id="solis-dawn" type="button">
+          <strong>
+            Dawn
+          </strong>
+          <span id="solis-dawn-result">
+            —
+          </span>
+        </button>
+        <button id="solis-day" type="button">
+          <strong>
+            Day
+          </strong>
+          <span id="solis-day-result">
+            —
+          </span>
+        </button>
+        <button id="solis-dusk" type="button">
+          <strong>
+            Dusk
+          </strong>
+          <span id="solis-dusk-result">
+            —
+          </span>
+        </button>
+        <button id="solis-night" type="button">
+          <strong>
+            Night
+          </strong>
+          <span id="solis-night-result">
+            —
+          </span>
+        </button>
+      </div>
+      <label for="solis-transition">
+        Transition duration
+        <strong id="solis-transition-label">
+        </strong>
+      </label>
+      <input id="solis-transition" max="90" min="0" step="5" type="range" value="30"/>
+      <p>
+        Fixed solar day: 06:00–18:00. Samples recompute using the selected window.
+      </p>
+    </section>
+    <section class="solis-panel">
+      <h2>
+        Selected phase
+      </h2>
+      <div class="solis-sample" id="solis-sample">
+        <h2 id="solis-heading">
+          —
+        </h2>
+        <p id="solis-next">
+          —
+        </p>
+        <div class="solis-glow">
+        </div>
+      </div>
+    </section>
+  </div>
+  <section aria-label="Lighting state" class="solis-metrics">
+    <div class="solis-metric">
+      <span>
+        Requested mode
+      </span>
+      <strong id="solis-mode-value">
+        —
+      </strong>
+    </div>
+    <div class="solis-metric">
+      <span>
+        Resolved theme
+      </span>
+      <strong id="solis-theme-value">
+        —
+      </strong>
+    </div>
+    <div class="solis-metric">
+      <span>
+        Solar phase
+      </span>
+      <strong id="solis-phase-value">
+        —
+      </strong>
+    </div>
+    <div class="solis-metric">
+      <span>
+        Intensity
+      </span>
+      <strong id="solis-intensity-value">
+        —
+      </strong>
+    </div>
+  </section>
+  <details>
+    <summary>
+      Inspect actual Solis state
+    </summary>
+    <pre class="solis-output" id="solis-state"></pre>
+  </details>
+  <footer class="solis-foot">
+    Solis 0.2.0 · Headless lighting · Host-owned presentation
+  </footer>
+</main>

@@ -1,0 +1,16 @@
+{
+  "title": "Solis",
+  "description": "Time-aware lighting for applications.",
+  "project": {
+    "label": "blcklab/solis",
+    "url": "https://github.com/blcklab/solis"
+  },
+  "ref": "master",
+  "content": {
+    "root": "."
+  },
+  "entry": "README.md",
+  "playground": {
+    "manifest": ".principia/playground.json"
+  }
+}

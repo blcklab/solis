@@ -1,0 +1,134 @@
+<main class="solis-shell">
+  <header>
+    <span class="solis-kicker">
+      BLCKLAB / SOLIS / 0.2.0
+    </span>
+    <h1>
+      Lighting Studio
+    </h1>
+    <p>
+      A day-to-night landscape driven by real Solis lighting state.
+    </p>
+  </header>
+  <div class="solis-grid">
+    <section class="solis-panel solis-landscape">
+      <canvas aria-label="Illustrated solar landscape" height="540" id="solis-sky" width="960">
+      </canvas>
+      <div class="solis-caption" id="solis-caption">
+        Illustrative sky · deterministic solar schedule
+      </div>
+    </section>
+    <section class="solis-panel">
+      <h2>
+        Lighting controls
+      </h2>
+      <label for="solis-mode">
+        Requested mode
+      </label>
+      <select id="solis-mode">
+        <option selected="" value="auto">
+          Auto
+        </option>
+        <option value="system">
+          System
+        </option>
+        <option value="light">
+          Light
+        </option>
+        <option value="dark">
+          Dark
+        </option>
+      </select>
+      <label for="solis-time">
+        Scenario time
+        <strong id="solis-time-label">
+        </strong>
+      </label>
+      <input id="solis-time" max="1439" min="0" step="1" type="range" value="350"/>
+      <label for="solis-transition">
+        Transition window
+        <strong id="solis-transition-label">
+        </strong>
+      </label>
+      <input id="solis-transition" max="90" min="0" step="5" type="range" value="30"/>
+      <label for="solis-system">
+        System preference
+      </label>
+      <select id="solis-system">
+        <option selected="" value="light">
+          Light
+        </option>
+        <option value="dark">
+          Dark
+        </option>
+      </select>
+      <div class="solis-actions">
+        <button id="solis-dawn" type="button">
+          Dawn
+        </button>
+        <button id="solis-noon" type="button">
+          Noon
+        </button>
+        <button id="solis-dusk" type="button">
+          Dusk
+        </button>
+        <button id="solis-night" type="button">
+          Night
+        </button>
+      </div>
+      <p>
+        Scenario: sunrise 06:00, sunset 18:00. All times are browser-local.
+      </p>
+    </section>
+  </div>
+  <section aria-label="Lighting state" class="solis-metrics">
+    <div class="solis-metric">
+      <span>
+        Requested mode
+      </span>
+      <strong id="solis-mode-value">
+        —
+      </strong>
+    </div>
+    <div class="solis-metric">
+      <span>
+        Resolved theme
+      </span>
+      <strong id="solis-theme-value">
+        —
+      </strong>
+    </div>
+    <div class="solis-metric">
+      <span>
+        Solar phase
+      </span>
+      <strong id="solis-phase-value">
+        —
+      </strong>
+    </div>
+    <div class="solis-metric">
+      <span>
+        Intensity
+      </span>
+      <strong id="solis-intensity-value">
+        —
+      </strong>
+    </div>
+  </section>
+  <section class="solis-panel">
+    <h2>
+      24-hour lighting profile
+    </h2>
+    <canvas aria-label="Automatic intensity across the day" class="solis-chart" height="150" id="solis-profile" width="900">
+    </canvas>
+  </section>
+  <details>
+    <summary>
+      Inspect actual Solis state
+    </summary>
+    <pre class="solis-output" id="solis-state"></pre>
+  </details>
+  <footer class="solis-foot">
+    Solis 0.2.0 · Headless lighting · Host-owned presentation
+  </footer>
+</main>
